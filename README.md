@@ -2,7 +2,7 @@
 
 ### Information technology Student | .NET Backend Developer
 
-I'm a Computer Science student at Zagazig University, currently focused on Backend Development and Software Engineering.
+I'm a Information technology student at Zagazig University, currently focused on Backend Development and Software Engineering.
 
 I enjoy building practical backend applications with C# and .NET while continuously improving my problem-solving and software engineering skills.
 
